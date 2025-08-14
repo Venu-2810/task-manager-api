@@ -1,0 +1,63 @@
+Phase 1:
+1.
+name:task-manager-api
+version:1.0.0
+description:A task manager API
+entry point:(index.js)
+test command:(left blank)
+git respository:(left blank)
+keywords:(left blank)
+author:Venusaini
+license:(ISC)
+
+2.
+Express: a popular Node.js web framework for building web applications and APIs.
+Body-parser: a middleware that parses the body of HTTP requests, making it easier to handle request data.
+Nodemon: a development tool that automatically restarts the server when changes are made to the code,improving development efficiency.
+
+Phase 2:
+1.
+I used express.json() middleware
+
+2.
+I used the following command to start my server: node app.js
+After running this, the following message appeared in the console: Server running on http://localhost:3000
+
+
+Phase 3:
+1.File reading and writing in Node.js is done using the fs module.I use fs.readFile() to read files and fs.writeFile() to write files.
+
+
+Phase 4:
+1.POST- to send data to the server to create a new task
+  GET-to retrieve all tasks or a specific task by id
+  PUT-to update an existing task
+  DELETE-to delete a task
+
+2.id,title,description,date,priority
+3.
+
+
+Phase 5:
+1.
+Filtering Tasks,Searching Tasks
+Why: These features enhance the task management API by allowing users to retrieve specific tasks based on their status, priority.
+
+2.
+Case sensitivity,Query parameter handling
+
+3.
+Tested the new endpoints using URL queries.
+
+
+
+Phase 6:
+1.
+I kept my code in separate files like server.js,tasks.model.js,and tasks.route.js.
+
+2.
+I used Postman to test my API endpoints and verify the responses.
+
+3.
+I would add more error handling and security features if I had more time.
+
